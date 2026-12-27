@@ -150,7 +150,7 @@ def create_xml_agent(
         from langchain_classic.agents import AgentExecutor, create_xml_agent
 
         prompt = hub.pull("hwchase17/xml-agent-convo")
-        model = ChatAnthropic(model="claude-3-haiku-20240307")
+        model = ChatAnthropic(model="claude-haiku-4-5-20251001")
         tools = ...
 
         agent = create_xml_agent(model, tools, prompt)
